@@ -4,9 +4,8 @@
  - 사용자 인터페이스를 만들기위해 페이스북과 인스타그램에서 개발한 오픈소스 자바스크립트 라이브러리
 ## 사용 언어: JavaScript
 
-## GetStarted
-https://facebook.github.io/react/docs/hello-world.html
-
+## GetStarted: https://facebook.github.io/react/docs/hello-world.html
+## Tutorial: https://facebook.github.io/react/tutorial/tutorial.html
 ## 폴더 구조
 ```
 -rw-r--r-- 1 shanta 197608  26435 9월   2 15:52 AUTHORS
